@@ -26,7 +26,7 @@ Building open-source Python tools, lightweight ML pipelines, Discord bots, and a
 | :--- | :--- | :--- |
 | **[Poketwo-Naming-AI-Bot](https://github.com/KawaiiHeroX/Poketwo-Naming-AI-Bot)** | Automated spawn identification & Discord integration | Overhaul in progress |
 | **PW Lecture Downloader** | Offline lecture downloader CLI for low-bandwidth access | Preparing release |
-| **JEE Portal Tracker** | Automated portal update monitor & notifier | Cleaning up |
+| **[Site-Radar](https://github.com/KawaiiHeroX/Site-Radar)** | Automated portal update monitor & notifier | v1.0.0 OUT |
 | **Dynamic Discord Bot** | Modular community bot framework | In development |
 
 ---
